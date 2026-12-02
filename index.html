@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forsterket onboarding</title>
+<meta name="description" content="En god start tar tid – og vi lager den sammen. Velg arbeidsgiversporet eller jobbsøkersporet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal-900:#0e2f3a; --teal-700:#1a4757;
+  --cream:#f6f1e7; --orange:#d96a2c;
+  --ink:#0a1f27; --muted:#4a5b65; --gold:#e8b04b;
+  --display:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:var(--sans);color:#fff;background:radial-gradient(1100px 680px at 50% -8%,#174250,#0e2f3a 62%);min-height:100vh;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column}
+.lwrap{flex:1;max-width:980px;margin:0 auto;padding:clamp(40px,7vh,72px) 20px 48px;text-align:center}
+.eyebrow{font-weight:700;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,5vw,48px);line-height:1.06;margin:0;letter-spacing:-.015em;color:#fff}
+.orient{color:#cfe0e4;font-size:clamp(15px,2vw,17.5px);line-height:1.55;max-width:34em;margin:22px auto 0}
+.mutual{max-width:38em;margin:30px auto 0;color:#cfe0e4;font-size:15px;line-height:1.55}
+.mutual b{color:#fff;font-weight:600}
+.fork{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:34px auto 6px;max-width:900px}
+.card{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:11px;background:var(--cream);color:var(--ink);border-radius:18px;padding:26px 24px;text-decoration:none;box-shadow:0 10px 34px rgba(0,0,0,.22);transition:transform .15s ease,box-shadow .15s ease}
+.card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:0 16px 42px rgba(0,0,0,.28);outline:none}
+.card .ic{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--teal-900);color:#fff}
+.card.k .ic{background:var(--orange)}
+.card .k-eyebrow{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-700)}
+.card.k .k-eyebrow{color:var(--orange)}
+.card h2{font-family:var(--display);font-weight:600;font-size:22px;margin:0;color:var(--teal-900)}
+.card p{margin:0;color:var(--muted);font-size:14.3px;line-height:1.5}
+.card .go{margin-top:5px;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14.3px;color:var(--teal-900)}
+.card.k .go{color:var(--orange)}
+.card .go svg{width:18px;height:18px}
+.subtle{text-align:center;margin:16px auto 0;color:#9fb6bc;font-size:13px;max-width:52em}
+footer{border-top:1px solid #ffffff1f;padding:24px 20px 30px;text-align:center}
+.avsender-l{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:7px}
+.avsender{color:#c4d4d9;font-size:13.5px;line-height:1.5;max-width:60ch;margin:0 auto}
+.pilot{display:inline-block;margin-top:12px;font-size:11.5px;color:#9fb6bc;border:1px solid #ffffff24;border-radius:999px;padding:4px 12px}
+.faggrunn{max-width:720px;margin:0 auto;padding:0 20px 36px;text-align:center}
+.faggrunn .fg-l{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:8px}
+.faggrunn p{margin:0;color:#8ea3a9;font-size:12px;line-height:1.55}
+.faggrunn .src{margin-top:6px;color:#76898f;font-size:11px}
+@media(max-width:720px){.fork{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+  <main class="lwrap">
+    <div class="eyebrow">Forsterket onboarding</div>
+    <h1>En god start betyr alt,<br>og vi skaper den sammen</h1>
+    <p class="orient">Å komme godt inn i en ny jobb skjer ikke på én dag. Det handler om å lære — å mestre oppgavene, vite hva som forventes, og finne sin plass i fellesskapet.</p>
+    <p class="mutual">Og læringen gjør alle sterkere: den nye vokser, og arbeidsplassen bygger erfaring som gjør neste gang enklere. <b>Det er her de store mulighetene ligger</b> — for arbeidsgiver, for arbeidsmiljøet og for den som skal inn. Nav stiller opp der det trengs. Velg sporet som passer deg:</p>
+
+    <div class="fork">
+      <a class="card a" href="arbeidsgiver.html">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M6 21V7l6-4 6 4v14M10 9h4M10 13h4M10 17h4"/></svg></div>
+        <div class="k-eyebrow">For deg som skal ansette</div>
+        <h2>Jeg er arbeidsgiver</h2>
+        <p>Se hvordan dere tar imot, lærer opp og følger opp nye medarbeidere — steg for steg, med Nav i ryggen.</p>
+        <span class="go">Til arbeidsgiversporet
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card k" href="kandidat.html">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4 21a8 8 0 0 1 16 0"/></svg></div>
+        <div class="k-eyebrow">For deg som vil i jobb</div>
+        <h2>Jeg er jobbsøker</h2>
+        <p>Bli kjent med egne styrker, forbered deg, og få en tryggere start i ny jobb — i ditt eget tempo.</p>
+        <span class="go">Til jobbsøkersporet
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+    <p class="subtle">Er du Nav-veileder eller markedsrådgiver? Begge sporene er laget for å brukes sammen med den du veileder.</p>
+  </main>
+
+  <footer>
+    <div class="avsender-l">Et samarbeid i Trøndelag</div>
+    <p class="avsender">Nav Trøndelag · Nav Arbeidslivssenter · Trøndelag fylkeskommune · Karrieresenteret i Trøndelag</p>
+    <span class="pilot">Pilot · utviklet for utprøving ved Nav-kontor i Trøndelag</span>
+  </footer>
+
+  <div class="faggrunn">
+    <div class="fg-l">Faglig grunnlag</div>
+    <p>Verktøyet bygger på forskning som forstår onboarding som en langvarig, gjensidig prosess gjennom hele det første året — ikke et enkeltstående introduksjonskurs. Sentralt står Dr. Talya N. Bauers rammeverk for strategisk onboarding, «de seks C-ene»: Compliance, Clarification, Confidence, Connection, Culture og Check-back.</p>
+    <p class="src">Kilde: Bauer, T. N. (2010/2015). <em>Onboarding New Employees: Maximizing Success.</em> SHRM Foundation.</p>
+  </div>
+</body>
+</html>
